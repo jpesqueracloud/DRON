@@ -1,2 +1,0 @@
-# DRON
-Actividad 2
